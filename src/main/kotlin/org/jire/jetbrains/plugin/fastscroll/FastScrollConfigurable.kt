@@ -1,4 +1,4 @@
-package org.jire.intellij.plugin.fastscroll
+package org.jire.jetbrains.plugin.fastscroll
 
 import com.intellij.openapi.options.BoundConfigurable
 import com.intellij.openapi.ui.DialogPanel
@@ -10,7 +10,7 @@ import com.intellij.ui.dsl.builder.bindValue
 import com.intellij.ui.dsl.builder.panel
 import com.intellij.ui.dsl.builder.selected
 import com.intellij.ui.layout.not
-import org.jire.intellij.plugin.fastscroll.FastScrollSettings.Companion.state
+import org.jire.jetbrains.plugin.fastscroll.FastScrollSettings.Companion.state
 
 class FastScrollConfigurable : BoundConfigurable("Fast-Scroll") {
 

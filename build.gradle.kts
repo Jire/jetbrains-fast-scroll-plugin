@@ -5,7 +5,7 @@ plugins {
     id("org.jetbrains.intellij.platform") version "2.7.2"
 }
 
-group = "org.jire.intellij.plugin"
+group = "org.jire.jetbrains.plugin"
 version = "1.0.0"
 
 repositories {

@@ -1,4 +1,4 @@
-package org.jire.intellij.plugin.fastscroll
+package org.jire.jetbrains.plugin.fastscroll
 
 import com.intellij.openapi.components.PersistentStateComponent
 import com.intellij.openapi.components.Service

@@ -1,4 +1,4 @@
-package org.jire.intellij.plugin.fastscroll
+package org.jire.jetbrains.plugin.fastscroll
 
 import java.awt.event.MouseWheelEvent
 

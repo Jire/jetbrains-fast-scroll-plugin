@@ -1,5 +1,5 @@
-<idea-plugin package="org.jire.intellij.plugin.fastscroll" allow-bundled-update="true">
-    <id>org.jire.intellij.plugin.fast-scroll</id>
+<idea-plugin package="org.jire.jetbrains.plugin.fastscroll" allow-bundled-update="true">
+    <id>org.jire.jetbrains.plugin.fast-scroll</id>
 
     <name>Fast-Scroll</name>
     <vendor url="https://jire.org">Jire</vendor>
@@ -21,9 +21,9 @@
 
     <extensions defaultExtensionNs="com.intellij">
         <applicationConfigurable
-                instance="org.jire.intellij.plugin.fastscroll.FastScrollConfigurable"
-                id="org.jire.intellij.plugin.fast-scroll.settings"
+                instance="org.jire.jetbrains.plugin.fastscroll.FastScrollConfigurable"
+                id="org.jire.jetbrains.plugin.fast-scroll.settings"
                 displayName="Fast-Scroll"/>
-        <postStartupActivity implementation="org.jire.intellij.plugin.fastscroll.FastScrollStartup"/>
+        <postStartupActivity implementation="org.jire.jetbrains.plugin.fastscroll.FastScrollStartup"/>
     </extensions>
 </idea-plugin>

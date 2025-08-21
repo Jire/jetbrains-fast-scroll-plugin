@@ -1,4 +1,4 @@
-package org.jire.intellij.plugin.fastscroll
+package org.jire.jetbrains.plugin.fastscroll
 
 import com.intellij.ide.IdeEventQueue
 import com.intellij.util.ui.UIUtil
