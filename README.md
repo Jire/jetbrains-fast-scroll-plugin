@@ -1,4 +1,4 @@
-# Jetbrains Fast-Scroll Plugin
+# Jetbrains Fast-Scroll Plugin ![Icon](.idea/icon.svg)
 
 _Allows you to scroll faster by holding CTRL._
 
