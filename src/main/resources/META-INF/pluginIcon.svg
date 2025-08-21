@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+     xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tB dB">
+  <title id="tB">Fast Scroll – Mouse Wheel with Gradient</title>
+  <desc id="dB">A mouse outline with a wheel and speed lines, styled with a JetBrains-like gradient.</desc>
+
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF0080"/>
+      <stop offset="100%" stop-color="#7928CA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mouse body -->
+  <path d="M12 18 C12 12 16 8 20 8 C24 8 28 12 28 18 V24 C28 30 24 34 20 34 C16 34 12 30 12 24 V18 Z"
+        stroke="url(#grad)" stroke-width="2" fill="none" />
+  <!-- Split line -->
+  <line x1="20" y1="10" x2="20" y2="17" stroke="url(#grad)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Wheel -->
+  <rect x="19" y="14" width="2" height="4" rx="1" fill="url(#grad)"/>
+  <!-- Speed lines -->
+  <line x1="30" y1="16" x2="36" y2="16" stroke="url(#grad)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="30" y1="20" x2="37" y2="20" stroke="url(#grad)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="30" y1="24" x2="35" y2="24" stroke="url(#grad)" stroke-width="2" stroke-linecap="round"/>
+</svg>

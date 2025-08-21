@@ -1,0 +1,23 @@
+<idea-plugin package="org.jire.intellij.plugin.fastscroll" allow-bundled-update="true">
+    <id>org.jire.intellij.plugin.fast-scroll</id>
+
+    <name>Fast-Scroll</name>
+    <vendor url="https://jire.org">Jire</vendor>
+    <description>
+        Allows you to scroll up/down faster by holding CTRL.
+
+        Perfectly emulates Eclipse's fast-scroll out of the box, but also fully customizable.
+
+        Linux Wayland mode is fully supported.
+    </description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <applicationConfigurable
+                instance="org.jire.intellij.plugin.fastscroll.FastScrollConfigurable"
+                id="org.jire.intellij.plugin.fast-scroll.settings"
+                displayName="Fast-Scroll"/>
+        <postStartupActivity implementation="org.jire.intellij.plugin.fastscroll.FastScrollStartup"/>
+    </extensions>
+</idea-plugin>

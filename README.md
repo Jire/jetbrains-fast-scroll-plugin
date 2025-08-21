@@ -1,0 +1,11 @@
+# Jetbrains Fast-Scroll Plugin
+
+_Allows you to scroll up/down faster by holding CTRL._
+
+* Perfectly emulates Eclipse's CTRL-scroll out of the box, but also fully customizable.
+* Supports both block (like Eclipse) and unit increment scrolling.
+* Works across all menus, tool windows, and editor panes.
+* IntelliJ's new Wayland on Linux mode is fully supported.
+
+This is an ideal replacement for the old [Fast-Scrolling](https://plugins.jetbrains.com/plugin/7573-fast-scrolling)
+plugin.
