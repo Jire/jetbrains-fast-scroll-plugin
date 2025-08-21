@@ -3,13 +3,19 @@
 
     <name>Fast-Scroll</name>
     <vendor url="https://jire.org">Jire</vendor>
-    <description>
-        Allows you to scroll up/down faster by holding CTRL.
-
-        Perfectly emulates Eclipse's fast-scroll out of the box, but also fully customizable.
-
-        Linux Wayland mode is fully supported.
-    </description>
+    <description><![CDATA[
+        <i>Allows you to scroll faster by holding CTRL.</i>
+        <br />
+        <ul>
+            <li>Perfectly emulates Eclipse's CTRL-scroll out of the box, but also fully customizable.</li>
+            <li>Supports both block (like Eclipse) and unit increment scrolling.</li>
+            <li>Works across all menus, tool windows, and editor panes.</li>
+            <li>Works with horizontal scrolling.</li>
+            <li>IntelliJ's new Wayland on Linux mode is fully supported.</li>
+        </ul>
+        <br />
+        This is an ideal replacement for the old <a href="https://plugins.jetbrains.com/plugin/7573-fast-scrolling">Fast-Scrolling</a> plugin.
+    ]]></description>
 
     <depends>com.intellij.modules.platform</depends>
 
